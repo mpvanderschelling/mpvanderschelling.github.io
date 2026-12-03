@@ -17,7 +17,7 @@
     generation on HPC clusters.</li>
     <li><b>Python Code of Conduct:</b> Co-author and maintainer of the Bessa Group Python Development
     Code of Conduct, the standard all of the group's Python developers follow to keep research code
-    consistent, maintainable and FAIR, by writing its coding-style and packaging guidelines and an
+    consistent, maintainable and FAIR, by writing its coding-style and packaging guidelines, CI/CD and an
     AI-agent review workflow that checks repositories against it automatically.</li>
     <li><b>Learning to Choose Optimizers:</b> Developing L2CO, a meta-learned optimizer-selection
     framework that matches or outperforms the single best optimizer on standard black-box benchmarks
@@ -129,8 +129,8 @@
     <a href="https://nl.krohne.com/nl/">KROHNE New Technologies</a>.
     <ul class="resume-item-list">
     <li><b>Masterclass:</b> Earned the ISTQB Foundation certificate and completed ALTEN's six-week C++
-    software masterclass by building an autonomous Bomberman agent with object-oriented design, UML
-    and unit tests.</li>
+    software masterclass by building an autonomous Bomberman agent with object-oriented design, UML,
+    unit tests and Scrum.</li>
     <li><b>Portable clamp-on flowmeter:</b> Automated testing of KROHNE's companion Android app by
     writing Xamarin UITest suites in C# and JavaScript scripts that verify the flowmeter's sensor
     data, and reported the results to the development team.</li>
